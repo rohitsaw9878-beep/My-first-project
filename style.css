@@ -1,0 +1,109 @@
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: white;
+  color: grey;
+}
+
+header {
+  background: black;
+  color: white;
+  padding: 50px ;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin:  15px;
+}
+
+nav a:hover {
+  color: yellow;
+}
+
+/* Hero section */
+.details {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #0078ff, #00c6ff);
+  color: white;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: blue;
+  color:white;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background: #ffcc00;
+  color: #000;
+}
+
+/* Product page */
+.products {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 40px;
+}
+
+.product-card {
+    background-color: #d2b48c;
+    width: 200px;
+    text-align: center;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+  width: 200px;
+  height: 200px;
+  object-fit:cover1q;
+}
+
+button {
+  background: #0078ff;
+  color: white;
+  border: none;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ffcc00;
+  color: #000;
+}
+
+/* About page */
+.about {
+  padding: 50px;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  background: #222222;
+  color: white;
+  padding: 10px 0;
+  margin-top: 40px;
+}
+h1 {
+  color: black;
+  padding: 20px ;
+  text-align: center;
+}
+/* sign page*/
+.sign {
+    background: white;
+    text-align: center;
+}
+
+</style>
